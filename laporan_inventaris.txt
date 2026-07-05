@@ -1,0 +1,14 @@
+ID: SNW01
+Nama: Pedang Naga
+Rarity: Legendary
+Min. Level: 25
+ATK Power: 80
+Tipe: Melee
+------------------------
+ID: ARMO2
+Nama: Zirah Naga
+Rarity: Legendary
+Min. Level: 25
+DEF Power: 80
+Slot: Dada
+------------------------
